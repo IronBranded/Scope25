@@ -1,0 +1,23 @@
+# Run folders and their contents must never be committed: they hold confidential scan results.
+CSDC-Report_*/
+state.json
+state.json.tmp
+manual-imports/
+report/
+logs/
+*.pdf
+*.html
+
+# Targets files list real sites, OneDrives and mailboxes. Only the sample is tracked.
+*.csv
+!samples/*.csv
+
+# Generated rule packages and keyword dictionaries
+*.xml
+
+# OS and editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+*.swp

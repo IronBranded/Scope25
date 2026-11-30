@@ -1,0 +1,7 @@
+Type,Identifier,OwnerUpn
+Site,https://contoso.sharepoint.com/sites/Finance,
+Site,https://contoso.sharepoint.com/sites/HR,
+OneDrive,https://contoso-my.sharepoint.com/personal/jdoe_contoso_com,jdoe@contoso.com
+OneDrive,https://contoso-my.sharepoint.com/personal/asmith_contoso_com,asmith@contoso.com
+Mailbox,payroll@contoso.com,
+Mailbox,jdoe@contoso.com,
